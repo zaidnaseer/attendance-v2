@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+insightface
+opencv-python
+numpy
+pillow
+sqlalchemy
+psycopg2-binary
+python-multipart
+faiss-cpu
+onnxruntime

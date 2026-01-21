@@ -1,0 +1,4 @@
+# app/config.py
+
+EMBEDDING_SIZE = 512
+MATCH_THRESHOLD = 0.35
